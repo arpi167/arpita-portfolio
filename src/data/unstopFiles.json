@@ -1,0 +1,92 @@
+[
+ {
+  "id": "wcc-forge-48",
+  "title": "WCC Forge 48",
+  "organiser": "WeCodeCoders",
+  "dateLabel": "November 25, 2026",
+  "sortDate": "2026-11-25",
+  "originalFile": "/assets/unstop/originals/wcc-forge-48.pdf",
+  "previewImage": "/assets/unstop/previews/wcc-forge-48.jpg",
+  "thumbImage": "/assets/unstop/thumbs/wcc-forge-48.jpg"
+ },
+ {
+  "id": "kdsh-2026",
+  "title": "Kharagpur Data Science Hackathon (KDSH) 2026",
+  "organiser": "Indian Institute of Technology (IIT) Kharagpur",
+  "dateLabel": "October 16, 2026",
+  "sortDate": "2026-10-16",
+  "originalFile": "/assets/unstop/originals/kdsh-2026.pdf",
+  "previewImage": "/assets/unstop/previews/kdsh-2026.jpg",
+  "thumbImage": "/assets/unstop/thumbs/kdsh-2026.jpg"
+ },
+ {
+  "id": "qrisis",
+  "title": "QRISIS",
+  "organiser": "OutThinkX",
+  "dateLabel": "October 14, 2026",
+  "sortDate": "2026-10-14",
+  "originalFile": "/assets/unstop/originals/qrisis.pdf",
+  "previewImage": "/assets/unstop/previews/qrisis.jpg",
+  "thumbImage": "/assets/unstop/thumbs/qrisis.jpg"
+ },
+ {
+  "id": "quizverse-2026",
+  "title": "Unstop Quizverse 2026",
+  "organiser": "Unstop",
+  "dateLabel": "October 5, 2026",
+  "sortDate": "2026-10-05",
+  "originalFile": "/assets/unstop/originals/quizverse-2026.pdf",
+  "previewImage": "/assets/unstop/previews/quizverse-2026.jpg",
+  "thumbImage": "/assets/unstop/thumbs/quizverse-2026.jpg"
+ },
+ {
+  "id": "national-data-science-olympiad",
+  "title": "National Data Science Olympiad (Pinnacle Excellence Conclave 2026)",
+  "organiser": "SRM Institute of Science and Technology",
+  "dateLabel": "August 2, 2026",
+  "sortDate": "2026-08-02",
+  "originalFile": "/assets/unstop/originals/national-data-science-olympiad.pdf",
+  "previewImage": "/assets/unstop/previews/national-data-science-olympiad.jpg",
+  "thumbImage": "/assets/unstop/thumbs/national-data-science-olympiad.jpg"
+ },
+ {
+  "id": "dsa-showdown-2026",
+  "title": "DSA Showdown 2026: National DSA Quiz Championship (Assessment)",
+  "organiser": "TechZen Innovation",
+  "dateLabel": "July 21, 2026",
+  "sortDate": "2026-07-21",
+  "originalFile": "/assets/unstop/originals/dsa-showdown-2026.pdf",
+  "previewImage": "/assets/unstop/previews/dsa-showdown-2026.jpg",
+  "thumbImage": "/assets/unstop/thumbs/dsa-showdown-2026.jpg"
+ },
+ {
+  "id": "gemini-quizoff-2026",
+  "title": "Google Gemini QuizOff 2026 (CampusCrew 100K Special)",
+  "organiser": "CampusCrew",
+  "dateLabel": "June 30, 2026",
+  "sortDate": "2026-06-30",
+  "originalFile": "/assets/unstop/originals/gemini-quizoff-2026.pdf",
+  "previewImage": "/assets/unstop/previews/gemini-quizoff-2026.jpg",
+  "thumbImage": "/assets/unstop/thumbs/gemini-quizoff-2026.jpg"
+ },
+ {
+  "id": "nexa-code-cup",
+  "title": "Nexa Code Cup (Screening)",
+  "organiser": "NexaSphere Club, GL Bajaj Group of Institutions, Mathura",
+  "dateLabel": "June 4, 2026",
+  "sortDate": "2026-06-04",
+  "originalFile": "/assets/unstop/originals/nexa-code-cup.pdf",
+  "previewImage": "/assets/unstop/previews/nexa-code-cup.jpg",
+  "thumbImage": "/assets/unstop/thumbs/nexa-code-cup.jpg"
+ },
+ {
+  "id": "data-sprint-2026-ml-round",
+  "title": "Data Sprint 2026: ML Round",
+  "organiser": "NIST and MAIT Data Science Club with HackerRank",
+  "dateLabel": "May 3, 2026",
+  "sortDate": "2026-05-03",
+  "originalFile": "/assets/unstop/originals/data-sprint-2026-ml-round.pdf",
+  "previewImage": "/assets/unstop/previews/data-sprint-2026-ml-round.jpg",
+  "thumbImage": "/assets/unstop/thumbs/data-sprint-2026-ml-round.jpg"
+ }
+]
